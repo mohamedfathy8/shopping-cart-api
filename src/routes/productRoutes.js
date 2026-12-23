@@ -11,7 +11,5 @@ router.get('/:id' , getProductValidator , GetProductById)
 router.put('/:id' , updateProductValidator , UpdateProductById)
 router.delete('/:id' , deleteProductValidator , DeleteProductById)
 
-// ابقي شوف حوار الادمن في الاخر
-// سيب كل راوتس الـ GET مفتوحة للكل، وحط protect و allowedTo('admin') على الـ POST و PUT و DELETE بس.
 module.exports = router; 
 

@@ -40,5 +40,3 @@ router.post("/verify-reset-code", verifyResetCodeValidator, verifyResetCode);
 router.get("/me", protect, loggedUserById);
 
 module.exports = router;
-
-// get by id
