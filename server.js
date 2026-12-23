@@ -2,7 +2,7 @@ require("dotenv").config();
 const connectDB = require("./src/config/db");
 const app = require("./app.js");
 const PORT = process.env.PORT;
-const ngrok = require("@ngrok/ngrok");
+//const ngrok = require("@ngrok/ngrok");
 
 // @desc    Connect to the database, start the Express server
 // @route   N/A (Server Bootstrap)
@@ -12,7 +12,8 @@ const StartServer = async () => {
 // 1) Connect to the database first
     await connectDB();
     console.log("Database connected successfully 🟢");
-
+    
+    /*
     async function forwardToApp() {
       const forwarder = await ngrok.forward({
         addr: process.env.PORT,
@@ -21,7 +22,8 @@ const StartServer = async () => {
       console.log(`Available at: ${forwarder.url()}`);
     }
     forwardToApp();
-
+    
+    */
     // 2) Start the Express server
     app.listen(PORT, () => {
       console.log(`Server running on port ${PORT}`);
